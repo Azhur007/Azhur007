@@ -91,10 +91,6 @@ Virtual nutritional guidance system built as a team project at university. An ea
 
 Terminal inventory manager in **Python**: add, remove, edit and list products, with an interactive menu (questionary), tables (tabulate/pandas) and file-based storage.
 
-### 💰 [Brazilian-Salary-Calculator](https://github.com/Azhur007/Brazilian-Salary-Calculator)
-
-**Python** calculator for an hourly worker's pay under Brazilian rules: regular and overtime hours, overtime premium, INSS (social security) deduction and a pay slip.
-
 ---
 
 ## `> LANGUAGES`
